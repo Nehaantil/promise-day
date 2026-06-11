@@ -1,7 +1,7 @@
 
 function showMessage() {
     document.getElementById("message").innerHTML =
-        "💘 I promise that i will do my best get placed nd will make my parents agree to  our marriage.  💘";
+        "💘 txt  💘";
 }
 
 // Floating hearts
